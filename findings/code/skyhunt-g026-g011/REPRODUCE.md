@@ -40,3 +40,9 @@ The six entries in `frames.json` are Sloan Digital Sky Survey DR17 corrected fra
 The six reference-star checks in gaia-check.json use a separate calibration. The measured plate RMS excludes target and time uncertainties. Matching nearby station 645 records on the two 1999 nights suggests times about 27 s earlier than our row estimates. The resulting shift is about 0.26″. Under that convention, offsets range from 0.34″ to 0.47″ against the full orbit and from 0.53″ to 0.66″ against the restricted orbit. The two motion-vector errors change by less than 0.001″. Absolute astrometry remains provisional. The precomputed positions in frames.json came from propagating the separate full ITF fit for G026, with topocentric correction at Apache Point. The two scripts check the restricted orbit fits and the image measurements respectively. They do not reproduce the larger discovery search. The 1999 positions were excluded from all orbit fits.
 
 Image credit goes to the [Sloan Digital Sky Survey](https://www.sdss4.org/dr17/). See the [SDSS data and image policy](https://www.sdss4.org/science/image-gallery/). For the underlying survey catalogs, credit the original observers, the [Minor Planet Center](https://minorplanetcenter.net/), and the [NOIRLab Source Catalog](https://datalab.noirlab.edu/).
+
+## Verification inputs
+
+The subsequent MPC ITF snapshot from 2026-12-16 06:28 UTC has SHA-256 `5c33cbe686209eb2ec170ffb0d7a52ca9c8aa62841f6892b4fb58bcaa0078423`. It came from the same rolling URL as the original. The 85 observation records for these two candidates were identical. The live file can change after assignment.
+
+In decam.csv the exposure name is an identifier. For mid-exposure times I used the NSC DR2 measurement MJD plus half the integration time, in days. Match by measid in nsc_dr2.meas. The four earlier exposure names contain times later than the recorded midpoints. No image measurement in this table was used in a submitted orbit.
